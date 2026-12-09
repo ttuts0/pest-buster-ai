@@ -1,0 +1,28 @@
+paths:
+  input_dir: /content/drive/Shareddrives/PestBusterAI/segmentation/raw_photos
+  output_dir: /content/drive/Shareddrives/PestBusterAI/segmentation/outputs/cropped_leaves
+  manifest: /content/drive/Shareddrives/PestBusterAI/segmentation/outputs/cropped_leaves/manifest.csv
+  smoke_test_dir: /content/drive/Shareddrives/PestBusterAI/segmentation/outputs/smoke_test
+
+model:
+  weights: /content/drive/Shareddrives/PestBusterAI/segmentation/weights/pretrained/yolo11n-seg.pt
+  confidence_threshold: 0.25
+  device: cuda:0
+  # null keeps all classes (for COCO smoke tests); use [grape_leaf] after training
+  class_filter: null
+
+sahi:
+  slice_height: 640
+  slice_width: 640
+  overlap_height_ratio: 0.2
+  overlap_width_ratio: 0.2
+  postprocess_type: GREEDYNMM
+  postprocess_match_metric: IOS
+  postprocess_match_threshold: 0.5
+
+crop:
+  output_size: 256
+  background_rgb: [0, 0, 0]   # confirm with the Stage 2 owner
+  margin_ratio: 0.05
+  min_leaf_area_px: 1024      # mask pixels in the source image; tune on real photos
+  jpeg_quality: 95

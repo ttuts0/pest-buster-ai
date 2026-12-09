@@ -1,0 +1,7 @@
+path: /content/drive/Shareddrives/PestBusterAI/segmentation/datasets/leaf_v1
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: grape_leaf

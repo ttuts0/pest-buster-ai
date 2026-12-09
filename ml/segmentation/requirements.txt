@@ -1,0 +1,8 @@
+# torch/torchvision are omitted: Colab preinstalls CUDA builds
+ultralytics>=8.3,<9
+sahi>=0.11.20,<0.12
+numpy
+pillow
+piexif
+pyyaml
+pytest

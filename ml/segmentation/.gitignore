@@ -1,0 +1,28 @@
+# Data and outputs
+data/
+datasets/
+raw_photos/
+outputs/
+runs/
+
+# Weights
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Images and archives (public repo: photos may contain GPS)
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][nN][gG]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.zip
+
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
