@@ -1,8 +1,17 @@
 # torch/torchvision are omitted: Colab preinstalls CUDA builds
-ultralytics>=8.3,<9
-sahi>=0.11.20,<0.12
-numpy
-pillow
-piexif
-pyyaml
-pytest
+# Smoke test passed on Colab with the versions below (Dec 2026)
+
+# Pinned exactly: these are what the pipeline depends on
+ultralytics==8.4.231
+sahi==0.11.36
+piexif==1.1.3
+
+# Preinstalled on Colab: lower bounds only, so pip doesn't force
+# reinstalls that could conflict with Colab's own packages
+# (tested with numpy 2.4.6, pillow 13.0.0, PyYAML 6.0.4)
+numpy>=2.0
+pillow>=11.0
+pyyaml>=6.0
+
+# Dev only
+pytest==9.2.0
