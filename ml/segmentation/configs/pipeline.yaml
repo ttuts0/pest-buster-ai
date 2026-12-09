@@ -1,11 +1,11 @@
 paths:
-  input_dir: /content/drive/Shareddrives/PestBusterAI/segmentation/raw_photos
-  output_dir: /content/drive/Shareddrives/PestBusterAI/segmentation/outputs/cropped_leaves
-  manifest: /content/drive/Shareddrives/PestBusterAI/segmentation/outputs/cropped_leaves/manifest.csv
-  smoke_test_dir: /content/drive/Shareddrives/PestBusterAI/segmentation/outputs/smoke_test
+  input_dir: /content/drive/MyDrive/PestBusterAI/segmentation/raw_photos
+  output_dir: /content/drive/MyDrive/PestBusterAI/segmentation/outputs/cropped_leaves
+  manifest: /content/drive/MyDrive/PestBusterAI/segmentation/outputs/cropped_leaves/manifest.csv
+  smoke_test_dir: /content/drive/MyDrive/PestBusterAI/segmentation/outputs/smoke_test
 
 model:
-  weights: /content/drive/Shareddrives/PestBusterAI/segmentation/weights/pretrained/yolo11n-seg.pt
+  weights: /content/drive/MyDrive/PestBusterAI/segmentation/weights/pretrained/yolo11n-seg.pt
   confidence_threshold: 0.25
   device: cuda:0
   # null keeps all classes (for COCO smoke tests); use [grape_leaf] after training
